@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Valentine 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.85);
+        border-radius: 25px;
+        padding: 50px 40px;
+        text-align: center;
+        box-shadow: 0 0 40px rgba(255, 0, 100, 0.4);
+        max-width: 420px;
+        position: relative;
+        animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+
+    h1 {
+        font-family: 'Great Vibes', cursive;
+        font-size: 46px;
+        color: #d6336c;
+        margin-bottom: 15px;
+    }
+
+    p {
+        font-size: 16px;
+        color: #555;
+        margin-bottom: 30px;
+    }
+
+    .rose {
+        font-size: 40px;
+        animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+    }
+
+    .btn {
+        background: linear-gradient(45deg, #ff4b7d, #ff758c);
+        border: none;
+        color: white;
+        padding: 14px 30px;
+        border-radius: 30px;
+        font-size: 16px;
+        cursor: pointer;
+        box-shadow: 0 10px 20px rgba(255, 75, 125, 0.4);
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        transform: scale(1.1);
+        box-shadow: 0 15px 30px rgba(255, 75, 125, 0.6);
+    }
+
+    .hearts span {
+        position: absolute;
+        color: rgba(255, 0, 100, 0.4);
+        font-size: 20px;
+        animation: fall 6s linear infinite;
+    }
+
+    @keyframes fall {
+        0% {
+            transform: translateY(-100px);
+            opacity: 0;
+        }
+        10% { opacity: 1; }
+        100% {
+            transform: translateY(100vh);
+            opacity: 0;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="hearts">
+    <span style="left:10%; animation-delay:0s;">💖</span>
+    <span style="left:30%; animation-delay:2s;">🌹</span>
+    <span style="left:50%; animation-delay:4s;">❤️</span>
+    <span style="left:70%; animation-delay:1s;">💐</span>
+    <span style="left:90%; animation-delay:3s;">💘</span>
+</div>
+
+<div class="card">
+    <div class="rose">🌹</div>
+    <h1>Will you be my Val,<br>my angel?</h1>
+    <p>
+        From the moment you came into my life,<br>
+        everything became brighter, warmer, and sweeter.
+        This Valentine’s Day… I want it to be you 💕
+    </p>
+    <button class="btn" onclick="alert('I hope you say YES 💖🌹')">
+        Be My Valentine 💘
+    </button>
+</div>
+
+</body>
+</html>
